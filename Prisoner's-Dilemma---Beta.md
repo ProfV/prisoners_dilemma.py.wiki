@@ -1,3 +1,9 @@
+The Python programming for the Prisoners Dilemma- 
+
+
+
+
+
 import random
 person=random.randint(1, 2) 
 tellingnumber=random.randint(1, 4) 
